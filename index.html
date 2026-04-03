@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Tech — AI & Technology News</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">AI<span class="logo-accent">-Tech</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="#">AI</a></li>
+                <li><a href="#">Dev</a></li>
+                <li><a href="#">Reviews</a></li>
+                <li><a href="#">About</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" aria-label="Toggle theme">
+                    <span class="icon-sun">&#9788;</span>
+                    <span class="icon-moon">&#9790;</span>
+                </button>
+                <button class="subscribe-btn">Subscribe</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero / Featured Post -->
+        <section class="featured fade-in">
+            <div class="featured-badge">Featured</div>
+            <div class="featured-content">
+                <span class="tag tag-ai">Artificial Intelligence</span>
+                <h1><a href="post.html">Claude 4.6 Opus: What the Largest Context Window Means for Developers</a></h1>
+                <p>Anthropic's latest model pushes the boundary with a 1M token context window, enabling entirely new categories of AI applications — from full-codebase reasoning to book-length document analysis.</p>
+                <div class="post-meta">
+                    <div class="author">
+                        <div class="avatar">WK</div>
+                        <span>Waheed Khan</span>
+                    </div>
+                    <span>April 4, 2026</span>
+                    <span>8 min read</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Latest Posts -->
+        <section class="section-header fade-in">
+            <h2>Latest Articles</h2>
+            <div class="section-line"></div>
+        </section>
+
+        <section class="posts">
+            <article class="post-card fade-in">
+                <div class="card-label">01</div>
+                <span class="tag tag-ai">AI</span>
+                <h3><a href="post.html">OpenAI vs Google: The Race to AGI Heats Up in 2026</a></h3>
+                <p>With both companies releasing increasingly capable models, we break down where each stands and what's coming next.</p>
+                <div class="post-meta">
+                    <span>April 3, 2026</span>
+                    <span>6 min read</span>
+                </div>
+            </article>
+
+            <article class="post-card fade-in">
+                <div class="card-label">02</div>
+                <span class="tag tag-dev">Dev Tools</span>
+                <h3><a href="post.html">GitHub Copilot X: Is AI-Assisted Coding Living Up to the Hype?</a></h3>
+                <p>After a year of AI coding assistants going mainstream, we look at the real productivity gains — and the pitfalls developers should watch for.</p>
+                <div class="post-meta">
+                    <span>April 1, 2026</span>
+                    <span>5 min read</span>
+                </div>
+            </article>
+
+            <article class="post-card fade-in">
+                <div class="card-label">03</div>
+                <span class="tag tag-hardware">Hardware</span>
+                <h3><a href="post.html">NVIDIA's Next-Gen GPUs: What the B300 Means for AI Training</a></h3>
+                <p>NVIDIA's latest Blackwell chips promise 3x the inference performance. Here's what that means for startups and enterprise AI teams.</p>
+                <div class="post-meta">
+                    <span>March 29, 2026</span>
+                    <span>7 min read</span>
+                </div>
+            </article>
+
+            <article class="post-card fade-in">
+                <div class="card-label">04</div>
+                <span class="tag tag-ai">AI</span>
+                <h3><a href="post.html">The Rise of AI Agents: From Chatbots to Autonomous Workers</a></h3>
+                <p>AI agents are moving beyond simple Q&A. We explore how companies are deploying agents that can browse, code, and execute multi-step tasks.</p>
+                <div class="post-meta">
+                    <span>March 25, 2026</span>
+                    <span>9 min read</span>
+                </div>
+            </article>
+
+            <article class="post-card fade-in">
+                <div class="card-label">05</div>
+                <span class="tag tag-security">Security</span>
+                <h3><a href="post.html">AI-Powered Cybersecurity: Friend or Foe?</a></h3>
+                <p>The same AI that defends networks can be weaponized to attack them. A deep dive into the double-edged sword of AI in security.</p>
+                <div class="post-meta">
+                    <span>March 22, 2026</span>
+                    <span>6 min read</span>
+                </div>
+            </article>
+
+            <article class="post-card fade-in">
+                <div class="card-label">06</div>
+                <span class="tag tag-startup">Startups</span>
+                <h3><a href="post.html">10 AI Startups to Watch in 2026</a></h3>
+                <p>From drug discovery to autonomous vehicles, these startups are quietly building the future. Here are the ones VCs are most excited about.</p>
+                <div class="post-meta">
+                    <span>March 18, 2026</span>
+                    <span>10 min read</span>
+                </div>
+            </article>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter fade-in">
+            <h2>Stay ahead of the curve</h2>
+            <p>Get the latest AI and tech news delivered to your inbox every week.</p>
+            <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Thanks for subscribing!');">
+                <input type="email" placeholder="you@email.com" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">AI<span class="logo-accent">-Tech</span></a>
+                <p>Covering the intersection of artificial intelligence, technology, and the future.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Categories</h4>
+                <a href="#">Artificial Intelligence</a>
+                <a href="#">Dev Tools</a>
+                <a href="#">Hardware</a>
+                <a href="#">Startups</a>
+            </div>
+            <div class="footer-links">
+                <h4>Company</h4>
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">RSS Feed</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AI-Tech. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
